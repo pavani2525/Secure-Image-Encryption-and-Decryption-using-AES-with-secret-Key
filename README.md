@@ -1,9 +1,9 @@
-# 🔒 Secure Image Encryption and Decryption using AES with Secret Key
+#  Secure Image Encryption and Decryption using AES with Secret Key
 
-## 📌 Overview
+##  Overview
 This project is a secure image encryption and decryption system developed using **Python Flask** and the **Advanced Encryption Standard (AES)** algorithm. It enables users to encrypt image files with a 16-character secret key and decrypt them only with the same key, ensuring secure storage and transmission of images.
 
-## ✨ Features
+##  Features
 - Upload and encrypt image files.
 - Decrypt encrypted images using the correct secret key.
 - AES-CBC mode encryption for enhanced security.
@@ -11,7 +11,7 @@ This project is a secure image encryption and decryption system developed using 
 - Supports secure image storage and retrieval.
 - Displays original, encrypted, and decrypted images.
 
-## 🛠️ Technologies Used
+##  Technologies Used
 - Python
 - Flask
 - PyCryptodome
@@ -19,7 +19,7 @@ This project is a secure image encryption and decryption system developed using 
 - HTML/CSS
 - File Handling
 
-## 📂 Project Structure
+##  Project Structure
 
 ```
 Secure-Image-Encryption-Decryption-AES/
@@ -38,7 +38,7 @@ Secure-Image-Encryption-Decryption-AES/
 └── README.md
 ```
 
-## ⚙️ Installation
+##  Installation
 
 ### Clone the Repository
 
@@ -65,7 +65,7 @@ Open your browser and visit:
 http://127.0.0.1:5000
 ```
 
-## 🚀 How It Works
+##  How It Works
 
 1. Upload an image file.
 2. Enter a 16-character secret key.
@@ -74,7 +74,7 @@ http://127.0.0.1:5000
 5. To recover the original image, provide the same secret key.
 6. The image is decrypted and restored successfully.
 
-## 📸 Screenshots
+##  Screenshots
 
 Add screenshots of:
 - Login Page
@@ -82,30 +82,30 @@ Add screenshots of:
 - Encryption Process
 - Decryption Process
 
-## 🔐 Security Features
+##  Security Features
 - AES (Advanced Encryption Standard) algorithm.
 - CBC mode encryption with Initialization Vector (IV).
 - 16-character secret key validation.
 - Protection against unauthorized access.
 
-## 📌 Applications
+##  Applications
 - Secure image sharing.
 - Cloud storage security.
 - Medical image protection.
 - Military and defense communication.
 - Confidential image management.
 
-## 🎯 Future Enhancements
+##  Future Enhancements
 - User authentication and registration.
 - Database integration for storing user details.
 - Support for multiple encryption algorithms.
 - Image compression before encryption.
 - Download encrypted and decrypted files.
 
-## 👩‍💻 Author
+##  Author
 
 **Pavani Bodapatla**
 
-## 📜 License
+##  License
 
 This project is developed for educational and learning purposes.
